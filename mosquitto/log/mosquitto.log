@@ -1,0 +1,215 @@
+1789924656: mosquitto version 2.1.2 starting
+1789924656: Config loaded from /mosquitto/config/mosquitto.conf.
+1789924656: Bridge support available.
+1789924656: Persistence support available.
+1789924656: TLS support available.
+1789924656: TLS-PSK support available.
+1789924656: Websockets support available.
+1789924656: Opening ipv4 listen socket on port 1883.
+1789924656: mosquitto version 2.1.2 running
+1789924855: New connection from 172.17.0.1:37078 on port 1883.
+1789924855: New client connected from 172.17.0.1:37078 as PYTHON_RAW_001 (p4, c1, k60).
+1789924855: Client PYTHON_RAW_001 [172.17.0.1:37078] disconnected: connection closed by client.
+1789924935: New connection from 172.17.0.1:43544 on port 1883.
+1789924935: New client connected from 172.17.0.1:43544 as SENSOR_PH_001 (p4, c1, k60).
+1789924968: New connection from 127.0.0.1:37798 on port 1883.
+1789924968: New client connected from 127.0.0.1:37798 as auto-6AFB6C0E-281B-9AC2-6B9D-42A8A50317D8 (p4, c1, k60).
+1789924976: Client auto-6AFB6C0E-281B-9AC2-6B9D-42A8A50317D8 [127.0.0.1:37798] disconnected.
+1789924981: New connection from 127.0.0.1:43876 on port 1883.
+1789924981: New client connected from 127.0.0.1:43876 as auto-A62A6835-0F32-F49E-3075-482CA7CF9271 (p4, c1, k60).
+1789924981: Client auto-A62A6835-0F32-F49E-3075-482CA7CF9271 [127.0.0.1:43876] disconnected.
+1789925031: New connection from 127.0.0.1:49446 on port 1883.
+1789925031: New client connected from 127.0.0.1:49446 as auto-72ACEAE1-064F-A220-B73E-2B2AECD21A16 (p4, c1, k60).
+1789925109: Client SENSOR_PH_001 [172.17.0.1:43544] disconnected.
+1789926456: Saving in-memory database to /mosquitto/data//mosquitto.db.
+1789926590: New connection from 172.17.0.1:43292 on port 1883.
+1789926590: New client connected from 172.17.0.1:43292 as PROCESADOR_INFLUX_001 (p4, c1, k60).
+1789927085: New connection from 172.17.0.1:59216 on port 1883.
+1789927085: New client connected from 172.17.0.1:59216 as SENSOR_PH_001 (p4, c1, k60).
+1789927492: Client auto-72ACEAE1-064F-A220-B73E-2B2AECD21A16 [127.0.0.1:49446] disconnected.
+1789928257: Saving in-memory database to /mosquitto/data//mosquitto.db.
+1789928845: Client SENSOR_PH_001 [172.17.0.1:59216] disconnected.
+1789928853: Client PROCESADOR_INFLUX_001 [172.17.0.1:43292] disconnected: connection closed by client.
+1789930058: Saving in-memory database to /mosquitto/data//mosquitto.db.
+1789931859: Saving in-memory database to /mosquitto/data//mosquitto.db.
+1789948048: Saving in-memory database to /mosquitto/data//mosquitto.db.
+1789949849: Saving in-memory database to /mosquitto/data//mosquitto.db.
+1789951650: Saving in-memory database to /mosquitto/data//mosquitto.db.
+1789953451: Saving in-memory database to /mosquitto/data//mosquitto.db.
+1789955252: Saving in-memory database to /mosquitto/data//mosquitto.db.
+1789957052: Saving in-memory database to /mosquitto/data//mosquitto.db.
+1789958853: Saving in-memory database to /mosquitto/data//mosquitto.db.
+1789959389: New connection from 172.17.0.1:35834 on port 1883.
+1789959389: New client connected from 172.17.0.1:35834 as PROCESADOR_PH_SUELO_001 (p4, c1, k60).
+1789959473: New connection from 172.17.0.1:37002 on port 1883.
+1789959473: New client connected from 172.17.0.1:37002 as SIMULADOR_PH_SUELO_001 (p4, c1, k60).
+1789960654: Saving in-memory database to /mosquitto/data//mosquitto.db.
+1789961516: Client SIMULADOR_PH_SUELO_001 [172.17.0.1:37002] disconnected.
+1789961520: Client PROCESADOR_PH_SUELO_001 [172.17.0.1:35834] disconnected: connection closed by client.
+1789961692: mosquitto version 2.1.2 terminating
+1789961692: Saving in-memory database to /mosquitto/data//mosquitto.db.
+1790262577: mosquitto version 2.1.2 starting
+1790262577: Config loaded from /mosquitto/config/mosquitto.conf.
+1790262577: Bridge support available.
+1790262577: Persistence support available.
+1790262577: TLS support available.
+1790262577: TLS-PSK support available.
+1790262577: Websockets support available.
+1790262577: Opening ipv4 listen socket on port 1883.
+1790262577: mosquitto version 2.1.2 running
+1790263276: mosquitto version 2.1.2 terminating
+1790263276: Saving in-memory database to /mosquitto/data//mosquitto.db.
+1790867676: mosquitto version 2.1.2 starting
+1790867676: Config loaded from /mosquitto/config/mosquitto.conf.
+1790867676: Bridge support available.
+1790867676: Persistence support available.
+1790867676: TLS support available.
+1790867676: TLS-PSK support available.
+1790867676: Websockets support available.
+1790867676: Opening ipv4 listen socket on port 1883.
+1790867676: mosquitto version 2.1.2 running
+1790869477: Saving in-memory database to /mosquitto/data//mosquitto.db.
+1790871277: Saving in-memory database to /mosquitto/data//mosquitto.db.
+1790871494: New connection from 172.17.0.1:36986 on port 1883.
+1790871494: New client connected from 172.17.0.1:36986 as PROCESADOR_PH_SUELO_001 (p4, c1, k60).
+1790871513: New connection from 172.17.0.1:59458 on port 1883.
+1790871513: New client connected from 172.17.0.1:59458 as SIMULADOR_PH_SUELO_001 (p4, c1, k60).
+1790871697: Client PROCESADOR_PH_SUELO_001 [172.17.0.1:36986] disconnected: connection closed by client.
+1790871711: New connection from 172.17.0.1:41572 on port 1883.
+1790871711: New client connected from 172.17.0.1:41572 as PROCESADOR_PH_SUELO_001 (p4, c1, k60).
+1790873040: Client PROCESADOR_PH_SUELO_001 [172.17.0.1:41572] disconnected: connection closed by client.
+1790873052: Client SIMULADOR_PH_SUELO_001 [172.17.0.1:59458] disconnected.
+1790873059: mosquitto version 2.1.2 terminating
+1790873059: Saving in-memory database to /mosquitto/data//mosquitto.db.
+1792613529: mosquitto version 2.1.2 starting
+1792613529: Config loaded from /mosquitto/config/mosquitto.conf.
+1792613529: Bridge support available.
+1792613529: Persistence support available.
+1792613529: TLS support available.
+1792613529: TLS-PSK support available.
+1792613529: Websockets support available.
+1792613529: Opening ipv4 listen socket on port 1883.
+1792613529: mosquitto version 2.1.2 running
+1792616802: Saving in-memory database to /mosquitto/data//mosquitto.db.
+1792618603: Saving in-memory database to /mosquitto/data//mosquitto.db.
+1792620403: Saving in-memory database to /mosquitto/data//mosquitto.db.
+1792622204: Saving in-memory database to /mosquitto/data//mosquitto.db.
+1792623983: mosquitto version 2.1.2 terminating
+1792623983: Saving in-memory database to /mosquitto/data//mosquitto.db.
+1795605393: mosquitto version 2.1.2 starting
+1795605393: Config loaded from /mosquitto/config/mosquitto.conf.
+1795605393: Bridge support available.
+1795605393: Persistence support available.
+1795605393: TLS support available.
+1795605393: TLS-PSK support available.
+1795605393: Websockets support available.
+1795605393: Opening ipv4 listen socket on port 1883.
+1795605393: mosquitto version 2.1.2 running
+1795605563: New connection from 127.0.0.1:53192 on port 1883.
+1795605563: New client connected from 127.0.0.1:53192 as auto-FA2F47FD-C1AB-9B0F-13A4-E6DA3536D9AA (p4, c1, k60).
+1795605593: New connection from 127.0.0.1:56486 on port 1883.
+1795605593: New client connected from 127.0.0.1:56486 as auto-EA2F912C-D78A-A815-154B-1DB1F0ABB4FC (p4, c1, k60).
+1795605593: Client auto-EA2F912C-D78A-A815-154B-1DB1F0ABB4FC [127.0.0.1:56486] disconnected.
+1795605796: New connection from 127.0.0.1:53390 on port 1883.
+1795605796: New client connected from 127.0.0.1:53390 as auto-AF2D157C-5D89-9E29-B67D-5FE96C6B33C2 (p4, c1, k60).
+1795605796: Client auto-AF2D157C-5D89-9E29-B67D-5FE96C6B33C2 [127.0.0.1:53390] disconnected.
+1795605846: Client auto-FA2F47FD-C1AB-9B0F-13A4-E6DA3536D9AA [127.0.0.1:53192] disconnected.
+1795605857: New connection from 127.0.0.1:49724 on port 1883.
+1795605857: New client connected from 127.0.0.1:49724 as auto-0104FBEA-CDCB-E402-F16C-8DC50DE9B158 (p4, c1, k60).
+1795605868: New connection from 127.0.0.1:38154 on port 1883.
+1795605868: New client connected from 127.0.0.1:38154 as auto-2F8BA8E9-187C-B16B-AF14-A9788AAA7633 (p4, c1, k60).
+1795605868: Client auto-2F8BA8E9-187C-B16B-AF14-A9788AAA7633 [127.0.0.1:38154] disconnected.
+1795607193: Saving in-memory database to /mosquitto/data//mosquitto.db.
+1795608457: New connection from 172.21.0.5:39744 on port 1883.
+1795608457: New client connected from 172.21.0.5:39744 as telegraf-suelo (p4, c1, k60).
+1795608628: New connection from 127.0.0.1:39562 on port 1883.
+1795608628: New client connected from 127.0.0.1:39562 as auto-9E89EB5A-EE72-69FA-FAB0-4A8E8811947B (p4, c1, k60).
+1795608628: Client auto-9E89EB5A-EE72-69FA-FAB0-4A8E8811947B [127.0.0.1:39562] disconnected.
+1795608777: New connection from 127.0.0.1:46256 on port 1883.
+1795608777: New client connected from 127.0.0.1:46256 as auto-BC7D2860-DD99-D6B0-2279-123F86C6D3F0 (p4, c1, k60).
+1795608777: Client auto-BC7D2860-DD99-D6B0-2279-123F86C6D3F0 [127.0.0.1:46256] disconnected.
+1795608836: New connection from 127.0.0.1:49530 on port 1883.
+1795608836: New client connected from 127.0.0.1:49530 as auto-335F4FE5-147F-62C9-4CC2-966618949E23 (p4, c1, k60).
+1795608836: Client auto-335F4FE5-147F-62C9-4CC2-966618949E23 [127.0.0.1:49530] disconnected.
+1795608960: Client telegraf-suelo [172.21.0.5:39744] disconnected.
+1795608961: New connection from 172.21.0.5:33766 on port 1883.
+1795608961: New client connected from 172.21.0.5:33766 as telegraf-suelo (p4, c1, k60).
+1795608994: Saving in-memory database to /mosquitto/data//mosquitto.db.
+1795609069: New connection from 127.0.0.1:46052 on port 1883.
+1795609069: New client connected from 127.0.0.1:46052 as auto-402EE90E-3F78-30F8-A3B1-C60BD2717815 (p4, c1, k60).
+1795609069: Client auto-402EE90E-3F78-30F8-A3B1-C60BD2717815 [127.0.0.1:46052] disconnected.
+1795610795: Saving in-memory database to /mosquitto/data//mosquitto.db.
+1795612595: Saving in-memory database to /mosquitto/data//mosquitto.db.
+1795614847: Saving in-memory database to /mosquitto/data//mosquitto.db.
+1795616647: Saving in-memory database to /mosquitto/data//mosquitto.db.
+1795617567: New connection from 172.17.0.1:40496 on port 1883.
+1795617567: Client 172.17.0.1 [172.17.0.1:40496] disconnected: connection closed by client.
+1795618069: New connection from 172.17.0.1:46824 on port 1883.
+1795618069: New client connected from 172.17.0.1:46824 as ESP32-Suelo-830c3890 (p4, c1, k15).
+1795618448: Saving in-memory database to /mosquitto/data//mosquitto.db.
+1795618938: Client ESP32-Suelo-830c3890 [172.17.0.1:46824] disconnected: exceeded timeout.
+1795631579: Saving in-memory database to /mosquitto/data//mosquitto.db.
+1795633380: Saving in-memory database to /mosquitto/data//mosquitto.db.
+1795638747: Saving in-memory database to /mosquitto/data//mosquitto.db.
+1795651844: mosquitto version 2.1.2 terminating
+1795651844: Saving in-memory database to /mosquitto/data//mosquitto.db.
+1795796450: mosquitto version 2.1.2 starting
+1795796450: Config loaded from /mosquitto/config/mosquitto.conf.
+1795796450: Bridge support available.
+1795796450: Persistence support available.
+1795796450: TLS support available.
+1795796450: TLS-PSK support available.
+1795796450: Websockets support available.
+1795796450: Opening ipv4 listen socket on port 1883.
+1795796450: mosquitto version 2.1.2 running
+1795796451: New connection from 172.21.0.3:36126 on port 1883.
+1795796451: New client connected from 172.21.0.3:36126 as telegraf-suelo (p4, c1, k60).
+1795798251: Saving in-memory database to /mosquitto/data//mosquitto.db.
+1795800051: Saving in-memory database to /mosquitto/data//mosquitto.db.
+1795801852: Saving in-memory database to /mosquitto/data//mosquitto.db.
+1795801944: mosquitto version 2.1.2 terminating
+1795801944: Saving in-memory database to /mosquitto/data//mosquitto.db.
+1796388081: mosquitto version 2.1.2 starting
+1796388081: Config loaded from /mosquitto/config/mosquitto.conf.
+1796388081: Bridge support available.
+1796388081: Persistence support available.
+1796388081: TLS support available.
+1796388081: TLS-PSK support available.
+1796388081: Websockets support available.
+1796388081: Opening ipv4 listen socket on port 1883.
+1796388081: mosquitto version 2.1.2 running
+1796388082: New connection from 172.21.0.2:45644 on port 1883.
+1796388082: New client connected from 172.21.0.2:45644 as telegraf-suelo (p4, c1, k60).
+1796389882: Saving in-memory database to /mosquitto/data//mosquitto.db.
+1796391683: Saving in-memory database to /mosquitto/data//mosquitto.db.
+1796396900: New connection from 127.0.0.1:44552 on port 1883.
+1796396900: New client connected from 127.0.0.1:44552 as auto-631E91C0-04EB-509E-40FB-BCEE61F720E8 (p4, c1, k60).
+1796396971: New connection from 127.0.0.1:60600 on port 1883.
+1796396971: New client connected from 127.0.0.1:60600 as auto-84915BA5-857A-CB95-EF5E-63F3F7385E4F (p4, c1, k60).
+1796396971: Client auto-84915BA5-857A-CB95-EF5E-63F3F7385E4F [127.0.0.1:60600] disconnected.
+1796397496: Saving in-memory database to /mosquitto/data//mosquitto.db.
+1796397992: New connection from 172.17.0.1:37834 on port 1883.
+1796397992: Client 172.17.0.1 [172.17.0.1:37834] disconnected: connection closed by client.
+1796399297: Saving in-memory database to /mosquitto/data//mosquitto.db.
+1796401049: Client telegraf-suelo [172.21.0.2:45644] disconnected.
+1796401050: New connection from 172.21.0.2:57734 on port 1883.
+1796401050: New client connected from 172.21.0.2:57734 as telegraf-suelo (p4, c1, k60).
+1796401097: Saving in-memory database to /mosquitto/data//mosquitto.db.
+1796401159: New connection from 127.0.0.1:46146 on port 1883.
+1796401159: New client connected from 127.0.0.1:46146 as auto-92429F3E-C491-04A9-7CA7-2A8B0B14F31B (p4, c1, k60).
+1796401159: Client auto-92429F3E-C491-04A9-7CA7-2A8B0B14F31B [127.0.0.1:46146] disconnected.
+1796401749: New connection from 127.0.0.1:34228 on port 1883.
+1796401749: New client connected from 127.0.0.1:34228 as auto-FBFCA2A2-7635-B0CA-A0C7-8B03253DF267 (p4, c1, k60).
+1796401749: Client auto-FBFCA2A2-7635-B0CA-A0C7-8B03253DF267 [127.0.0.1:34228] disconnected.
+1796401844: New connection from 127.0.0.1:49598 on port 1883.
+1796401844: New client connected from 127.0.0.1:49598 as auto-5A1B4447-4C4F-3A19-3875-3B9DBB13D193 (p4, c1, k60).
+1796401844: Client auto-5A1B4447-4C4F-3A19-3875-3B9DBB13D193 [127.0.0.1:49598] disconnected.
+1796402838: New connection from 172.17.0.1:57122 on port 1883.
+1796402838: New client connected from 172.17.0.1:57122 as ESP32-Suelo-830c3890 (p4, c1, k30).
+1796402898: Saving in-memory database to /mosquitto/data//mosquitto.db.
+1796404699: Saving in-memory database to /mosquitto/data//mosquitto.db.
+1796406501: Saving in-memory database to /mosquitto/data//mosquitto.db.
+1796407485: Client ESP32-Suelo-830c3890 [172.17.0.1:57122] disconnected: exceeded timeout.
+1796407494: Client telegraf-suelo [172.21.0.2:57734] disconnected.
+1796407496: mosquitto version 2.1.2 terminating
+1796407496: Saving in-memory database to /mosquitto/data//mosquitto.db.

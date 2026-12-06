@@ -1,0 +1,39 @@
+-----BEGIN PGP SIGNED MESSAGE-----
+Hash: SHA512
+
+{
+  "manifestVersion": "2.0.0",
+  "signatureType": "grafana",
+  "signedByOrg": "grafana",
+  "signedByOrgName": "Grafana Labs",
+  "plugin": "mysql",
+  "version": "13.1.8",
+  "time": 1796208053024,
+  "keyId": "7e4d0c6a708866e7",
+  "files": {
+    "plugin.json": "db25f94605bdc73b7b411b10c249a7abaef53b8c532e4f7ba48c6dc397e8903d",
+    "sql-query-editor.js": "fa1c10fd1491df9dca6b2a40c93cc0bca8360685e43edb10bffadc3f6fcf74a9",
+    "img/mysql_logo.svg": "3cdcf35878c4b16d63e45abf0d5a459edbb80f746fd5bf08d85a0fb339ee85e7",
+    "README.md": "9bd55a5dd6d8335ef15058cabbeaa66a1eec928055a416391502534445d0a283",
+    "156.js.map": "2b2fd401cc299bd767f32c75c1397a1942f104fb6f3e9d2d9b7167ebbb43f5f1",
+    "sql-query-editor.js.map": "97a6fdf57fd8f2fa37f9059e770de55db9231dc3584fc71fbea1b3b6e1ec0b12",
+    "LICENSE": "8486a10c4393cee1c25392769ddd3b2d6c242d6ec7928e1414efff7dfb2f07ef",
+    "CHANGELOG.md": "89104d7b41ec2c9dc53cd24d8d41432c580545abb84edd8d5301aedb8219bafe",
+    "module.js.map": "d476e8deb65a1e3631f6656ee1ee9f7685cd4b6eb0e04f1e97afd1ae7a5b3287",
+    "gpx_grafana-mysql-datasource_linux_amd64": "d649589198c8d61875ac4b770a2edd5673fe237fbce0a3aa0cf70cdee18aa4a3",
+    "module.js.LICENSE.txt": "ceb170eaa80002312bc3298e0d068917b8249823f83efd809135cd8c94672d6a",
+    "go_plugin_build_manifest": "8ab39f01f7cb0b039161ac890024868943558d26e64f3f17bdd39ac7d429044b",
+    "156.js": "9552557d1b7517232637fc9393a84e3aa4889448c963769f3d7750dfb534fe17",
+    "module.js": "771a159a1e368d182d9b2e97727f5a79af7bbf5ca44ea6c368e19ff917248ffb"
+  }
+}
+-----BEGIN PGP SIGNATURE-----
+
+wsA9BAETCgBtBYJrD/W1CRB+TQxqcIhm50UUAAAAAAAcACBzYWx0QG5vdGF0
+aW9ucy5vcGVucGdwanMub3Jnb1FFpiq2tM33EW1X3VWNFYipup0IbMd9F7W0
+f516U3QWIQTzOyW2kQdOhGNlcPN+TQxqcIhm5wAAu0QCCKChmFtggjGO71k4
+8rpKtU3pixwEVfd3EvwflzKA5VtA41p3SSSUcP54a/hrcj52/lQDZFFju99T
+gHr22GT9Ri4QAgilBrBska2QcjGZqIBvxBvpNe3z63C75nt/FVt8CwywXszx
+61dtEkvRHrbP+JcgaXEOxMS9vWI5Me+QeDU4DNs7uQ==
+=s9hw
+-----END PGP SIGNATURE-----
